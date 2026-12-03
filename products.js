@@ -18,11 +18,11 @@ window.STUDIO_DATA = {
         {title: 'Designed for home', text: 'Practical footprint with a distinctive steel finish.'}
       ],
       specs: [['Heating system', 'Single thermoblock'], ['Temperature control', 'PID'], ['Width', '270 mm'], ['Depth', '315 mm'], ['Height', '360 mm'], ['Colour', 'Black']],
-      price: 1822.00,
+      price: 1822,
       priceConfirmed: true,
       variantId: null,
       productUrl: '',
-      images: {hero: null, detail: null, scene: null, tech: null}
+      images: {hero: null, detail: null, scene: 'images/steel-uno.jpg', tech: null}
     },
     duo: {
       name: 'Ascaso Steel DUO PID — Black',
@@ -40,7 +40,7 @@ window.STUDIO_DATA = {
         {title: 'Work-area lighting', text: 'A considered detail for the espresso ritual.'}
       ],
       specs: [['Heating system', 'Dual thermoblock'], ['Temperature control', 'PID'], ['Brewing & steaming', 'Simultaneous'], ['Width', '270 mm'], ['Depth', '315 mm'], ['Height', '360 mm'], ['Colour', 'Black']],
-      price: 2204.00,
+      price: 2204,
       priceConfirmed: true,
       variantId: null,
       productUrl: '',
@@ -66,7 +66,7 @@ window.STUDIO_DATA = {
       priceConfirmed: true,
       variantId: null,
       productUrl: '',
-      images: {hero: null, detail: null, scene: null, tech: null}
+      images: {hero: null, detail: null, scene: 'images/baby-t-plus.jpg', tech: null}
     }
   },
   items: {
@@ -149,20 +149,6 @@ window.STUDIO_DATA = {
       required: false,
       hotspot: 'scale'
     },
-    cups: {
-      name: 'Cups — Moyee-compatible selection pending',
-      description: 'A specific cups product is awaiting catalogue confirmation.',
-      category: 'cups',
-      group: 'essentials',
-      price: null,
-      variantId: null,
-      productUrl: '',
-      image: null,
-      defaultSelected: false,
-      required: false,
-      selectable: false,
-      hotspot: 'cups'
-    },
     wdt: {
       name: 'Timemore PAX Orbital Needle Distributor with Stand — WDT Tool',
       description: 'An optional needle-distribution tool for espresso preparation. Confirm basket fit before purchase.',
@@ -173,7 +159,8 @@ window.STUDIO_DATA = {
       productUrl: '',
       image: null,
       defaultSelected: false,
-      required: false
+      required: false,
+      hotspot: 'cups'
     },
     distributor: {
       name: 'HT Coffee Distributor — Zebra Brown, 58 mm',
@@ -273,12 +260,12 @@ window.STUDIO_DATA = {
     knockbox: 'knockbox',
     scale: 'scale',
     coffee: 'coffee',
-    cups: 'cups'
+    cups: 'wdt'
   },
   recommendedSetup: ['machine', 'grinder'],
   hotspotPositions: {
     duo: {machine: [45, 57], grinder: [73, 48], tamper: [57, 84.1], pitcher: [70, 85.7], knockbox: [68.9, 71.1], scale: [21.4, 87.7], coffee: [40.4, 34.7], cups: [51.3, 34.9]},
-    uno: {machine: [45, 57], grinder: [73, 48], tamper: [26, 76], pitcher: [81, 72], knockbox: [16, 79], scale: [50, 85], coffee: [87, 43], cups: [64, 78]},
-    baby: {machine: [45, 57], grinder: [73, 48], tamper: [26, 76], pitcher: [81, 72], knockbox: [16, 79], scale: [50, 85], coffee: [87, 43], cups: [64, 78]}
+    uno: {machine: [45, 57], grinder: [73, 48], tamper: [57, 84.1], pitcher: [70, 85.7], knockbox: [68.9, 71.1], scale: [21.4, 87.7], coffee: [40.4, 34.7], cups: [51.3, 34.9]},
+    baby: {machine: [45, 57], grinder: [73, 48], tamper: [57, 84.1], pitcher: [70, 85.7], knockbox: [68.9, 71.1], scale: [21.4, 87.7], coffee: [40.4, 34.7], cups: [51.3, 34.9]}
   }
 };

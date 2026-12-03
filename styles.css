@@ -182,3 +182,4 @@ body {background:var(--moyee-white);color:var(--moyee-ink)}
 .hotspot-layer {
   z-index: 9;
 }
+.machine-price{font-size:12px;font-weight:700;color:#526b55;white-space:nowrap}@media(max-width:680px){.machine-price{font-size:10px}}

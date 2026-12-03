@@ -60,6 +60,7 @@
     const machine = D.machines[state.machine];
     document.querySelectorAll('.machine-tab').forEach(button => {
       const active = button.dataset.machine === state.machine;
+      button.querySelector('.machine-price').textContent = money(D.machines[button.dataset.machine].price);
       button.classList.toggle('active', active);
       button.setAttribute('aria-pressed', String(active));
     });

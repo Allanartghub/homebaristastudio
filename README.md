@@ -11,9 +11,11 @@ Edit `products.js`:
 - `coffeeCatalog.products` accepts real coffee products and variant options. Only an available variant with a real Shopify variant ID and price can be selected.
 - `hotspotPositions` holds responsive percentage coordinates.
 
-The local folder currently contains only the Steel DUO PID hero, detail, technical and kitchen-scene photos. UNO/Baby images and all product-card images are still missing. A machine without a confirmed scene image uses a labelled placeholder rather than reusing the DUO photo.
+The folder contains kitchen-scene photos for the Steel DUO PID, Steel UNO PID and Baby T Plus. Machine-specific hero, detail and technical photos are only available for the DUO; those slots remain labelled as pending for the UNO and Baby T Plus rather than reusing the wrong machine image. Product-card images are still pending.
 
-Machine prices are displayed as supplied: UNO PID €1,481, DUO PID €1,792 and Baby T Plus €4,250. The setup total sums the displayed prices. The grinder is currently displayed at €0 as requested. Its cart addition remains blocked until its Shopify variant ID is configured and the Shopify price is set to €0. Other supplied accessory prices are displayed directly. “From €7.70” is a coffee catalogue starting price only; it is never assigned to an unspecified coffee bag.
+Machine prices are displayed as supplied: UNO PID €1,822, DUO PID €2,204 and Baby T Plus €5,227.50. The setup total sums the displayed prices. The grinder is currently displayed at €0 as requested. Its cart addition remains blocked until its Shopify variant ID is configured and the Shopify price is set to €0. Other supplied accessory prices are displayed directly. “From €7.70” is a coffee catalogue starting price only; it is never assigned to an unspecified coffee bag.
+
+The UNO and Baby T Plus kitchen-scene images are mapped to `images/steel-uno.jpg` and `images/baby-t-plus.jpg` in the machine data. The separate hero, detail and technical image slots remain intentionally unmapped because those image files are not machine-specific product/detail shots.
 
 ## Hotspot editor
 1. In local development, add `?editHotspots=1` to the page URL to reveal **Adjust hotspot positions**. For example: `http://localhost:8000/?editHotspots=1`.
@@ -23,13 +25,13 @@ Machine prices are displayed as supplied: UNO PID €1,481, DUO PID €1,792 and
 5. Remove `?editHotspots=1` from the URL to hide the editor. The editor flag only works on a local file or localhost; it stays hidden on the published storefront. Desktop hover and click are supported; touch users can tap. Escape closes an open product card.
 
 ## Current Shopify mapping gaps
-- **Variant IDs and product URLs:** pending for the UNO PID, DUO PID, Baby T Plus, E64W S grinder; Timemore tamper, Thermo Rosetta pitcher, Rhino knock box, Acaia Lunar scale and selected cups; WDT tool, HT distributor, bean-tray scale, dosing cup, bag clips and Comandante grinder; plus every coffee variant.
+- **Variant IDs and product URLs:** pending for the UNO PID, DUO PID, Baby T Plus, E64W S grinder; Timemore tamper, Thermo Rosetta pitcher, Rhino knock box and Acaia Lunar scale; WDT tool, HT distributor, bean-tray scale, dosing cup, bag clips and Comandante grinder; plus every coffee variant.
 - **Shopify variant IDs:** still required for the machines, grinder, accessories and selected coffee variants before cart additions can succeed.
 - **Grinder price:** currently €0 on the page; confirm and update `items.grinder.price` before enabling its cart addition.
 - **Stock and availability:** Shopify remains authoritative at checkout.
 - **Coffee catalogue:** product titles, descriptions, images, bag-size variants, grind choices, availability and collection URL are not connected. “From €7.70” is not a selected product price.
-- **Cups:** the Moyee-compatible item, variant, URL and image are not yet confirmed; its hotspot cannot add an unspecified product.
-- **Machine images:** UNO (`hero-uno.jpg`, `detail-uno.jpg`, `scene-uno.jpg`, `tech-uno.jpg`) and Baby T Plus (`hero-baby.jpg`, `detail-baby.jpg`, `scene-baby.jpg`, `tech-baby.jpg`) are missing.
+- **Cups hotspot:** now assigned to the Timemore PAX Orbital Needle Distributor (WDT Tool) across all machine scenes; it shares selection state with its More Gear card.
+- **Machine images:** UNO and Baby T Plus kitchen scenes are provided as `images/steel-uno.jpg` and `images/baby-t-plus.jpg`; their machine-specific hero, detail and technical photos are still missing.
 - **Product images:** grinder, coffee, all hotspot accessories and all optional More Gear products are missing.
 - Verify compatibility of tampers, distributors, scales and dosing tools with each machine; confirm which accessories are included with each machine.
 - Confirm machine voltage, dimensions and included accessories with Moyee.
