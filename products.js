@@ -18,7 +18,7 @@ window.STUDIO_DATA = {
         {title: 'Designed for home', text: 'Practical footprint with a distinctive steel finish.'}
       ],
       specs: [['Heating system', 'Single thermoblock'], ['Temperature control', 'PID'], ['Width', '270 mm'], ['Depth', '315 mm'], ['Height', '360 mm'], ['Colour', 'Black']],
-      price: 1481,
+      price: 1822.00,
       priceConfirmed: true,
       variantId: null,
       productUrl: '',
@@ -40,7 +40,7 @@ window.STUDIO_DATA = {
         {title: 'Work-area lighting', text: 'A considered detail for the espresso ritual.'}
       ],
       specs: [['Heating system', 'Dual thermoblock'], ['Temperature control', 'PID'], ['Brewing & steaming', 'Simultaneous'], ['Width', '270 mm'], ['Depth', '315 mm'], ['Height', '360 mm'], ['Colour', 'Black']],
-      price: 1792,
+      price: 2204.00,
       priceConfirmed: true,
       variantId: null,
       productUrl: '',
@@ -62,7 +62,7 @@ window.STUDIO_DATA = {
         {title: 'Rotary pump', text: 'An adjustable system designed for a more considered workflow.'}
       ],
       specs: [['Heating system', 'Coffee thermoblock + steam boiler'], ['Temperature control', 'Independent PID'], ['Pump', 'Rotary'], ['Width', '350 mm'], ['Depth', 'Confirm variant'], ['Height', 'Confirm variant'], ['Colour', 'Black']],
-      price: 4250,
+      price: 5227.50,
       priceConfirmed: true,
       variantId: null,
       productUrl: '',
