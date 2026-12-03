@@ -45,15 +45,23 @@
   }
 
   function bindImage(element, path) {
+    const frame = element.closest('.intro-photo');
+    if (frame) frame.style.removeProperty('aspect-ratio');
     element.classList.remove('loaded');
-    element.onload = () => element.classList.add('loaded');
+    const markLoaded = () => {
+      element.classList.add('loaded');
+      if (frame && element.naturalWidth && element.naturalHeight) {
+        frame.style.aspectRatio = `${element.naturalWidth} / ${element.naturalHeight}`;
+      }
+    };
+    element.onload = markLoaded;
     element.onerror = () => element.classList.remove('loaded');
     if (!path) {
       element.removeAttribute('src');
       return;
     }
     element.src = path;
-    if (element.complete && element.naturalWidth) element.classList.add('loaded');
+    if (element.complete && element.naturalWidth) markLoaded();
   }
 
   function renderMachine() {

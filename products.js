@@ -22,7 +22,7 @@ window.STUDIO_DATA = {
       priceConfirmed: true,
       variantId: null,
       productUrl: '',
-      images: {hero: null, detail: null, scene: 'images/steel-uno.jpg', tech: null}
+      images: {hero: 'images/hero-uno.webp', detail: 'images/detail-uno.jpg', scene: 'images/steel-uno.jpg', tech: 'images/tech-uno.jpg'}
     },
     duo: {
       name: 'Ascaso Steel DUO PID — Black',
@@ -66,7 +66,7 @@ window.STUDIO_DATA = {
       priceConfirmed: true,
       variantId: null,
       productUrl: '',
-      images: {hero: null, detail: null, scene: 'images/baby-t-plus.jpg', tech: null}
+      images: {hero: 'images/hero-baby.jpg', detail: 'images/tech-baby.jpg', scene: 'images/baby-t-plus.jpg', tech: 'images/tech-baby.webp'}
     }
   },
   items: {
